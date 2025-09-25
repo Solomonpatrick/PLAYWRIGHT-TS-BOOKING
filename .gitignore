@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+
+# TypeScript build output (from "build": "tsc" script)
+dist/
+
+# Test artifacts (as configured in playwright.config.ts outputDir)
+reports/
+playwright-report/
+
+# Playwright cache
+/test-results/
+/playwright/.cache/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment variables (BASE_URL override)
+.env
+.env.local
+
+# IDE files
+.vscode/settings.json
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+
+# TypeScript build cache
+*.tsbuildinfo
